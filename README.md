@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hinal Desai: Regulatory Affairs Portfolio
 
-<!--
-**hinal-desai/hinal-desai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Portfolio of Hinal Dhanesh Desai, MS Regulatory Affairs (Biopharmaceutical) student at Northeastern University, Boston.
 
-Here are some ideas to get you started:
+**View the portfolio:** https://hinal-desai.github.io
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What's inside
+- Regulatory affairs internship experience (Alkem Laboratories, Ipca Laboratories)
+- Projects on FDA strategy, clinical protocols, compliance and labeling
+- Writing sample: *Aligning Global Standards* (research paper)
+- Project decks: FERRICORE and ENCAPSUDRY
+
+## Contact
+- Email: desai.hina@northeastern.edu
+- LinkedIn: linkedin.com/in/hinaldesai02
